@@ -3,14 +3,14 @@ export const SITE_CONFIG = {
   description:
     "Expert pension consulting and retirement planning for educators. Maximize your benefits and secure your future.",
   url: "https://tpensions.com",
-  phone: "(956) 413-7528",
+  phone: "(800) 474-1440",
   email: "jfigueroa@tpensions.com",
   agent: {
     name: "Jorge Figueroa",
     title: "Financial Educator",
     license: "2339548",
     directPhone: "(956) 413-7528",
-    officePhone: "(956) 413-7528",
+    officePhone: "(800) 474-1440",
   },
   locations: [
     {
