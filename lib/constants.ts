@@ -31,5 +31,3 @@ export const NAV_LINKS = [
   { label: "Calculator", href: "/calculator" },
   { label: "Contact", href: "/contact" },
 ] as const;
-
-export const FORMSPREE_FORM_ID = "YOUR_FORMSPREE_FORM_ID";

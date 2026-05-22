@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { Phone, Globe, Award, Mail, MapPin } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import { ContactForm } from "@/components/contact-form";
+import { CalendlyEmbed } from "@/components/calendly-embed";
 import { SITE_CONFIG } from "@/lib/constants";
 import { useTranslation } from "@/lib/language-context";
 
@@ -66,7 +66,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-6xl px-4 lg:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-5">
             <div className="lg:col-span-3">
-              <ContactForm />
+              <CalendlyEmbed />
             </div>
 
             <div className="lg:col-span-2 space-y-4">

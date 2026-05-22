@@ -346,7 +346,7 @@ const es: Translations = {
       "Programe una consulta gratuita con nuestros especialistas en pensiones. Estamos aquí para ayudarle a planificar una jubilación segura.",
     pageTitle: "Contáctenos",
     pageSubtitle:
-      "¿Listo para dar el siguiente paso? Comuníquese para una consulta gratuita y sin compromiso con",
+      "¿Listo para dar el siguiente paso? Elija un horario para una consulta gratuita y sin compromiso con",
     tollFree: "Línea Gratuita",
     tollFreeDetail: "Lun-Vie, 8am-6pm",
     direct: "Directo",
@@ -361,34 +361,9 @@ const es: Translations = {
       "Sirviendo a educadores desde nuestra oficina en Texas.",
   },
 
-  // Formulario de Contacto
-  contactForm: {
-    title: "Envíenos un Mensaje",
-    firstName: "Nombre",
-    firstNamePlaceholder: "Juan",
-    lastName: "Apellido",
-    lastNamePlaceholder: "García",
-    emailLabel: "Correo Electrónico",
-    emailPlaceholder: "juan@ejemplo.com",
-    phone: "Número de Teléfono",
-    phonePlaceholder: "(555) 123-4567",
-    topic: "Tema",
-    topicPlaceholder: "Seleccione un tema...",
-    topicPension: "Consultoría de Pensiones",
-    topicRetirement: "Planificación de Jubilación",
-    topicBenefits: "Revisión de Beneficios",
-    topicSpousal: "Planificación Conyugal",
-    topicTax: "Estrategia Fiscal",
-    topicEarly: "Jubilación Anticipada",
-    topicOther: "Otro",
-    message: "Mensaje",
-    messagePlaceholder:
-      "Cuéntenos sobre su situación y cómo podemos ayudarle...",
-    sending: "Enviando...",
-    send: "Enviar Mensaje",
-    successTitle: "Mensaje Enviado",
-    successMessage:
-      "Gracias por comunicarse. Uno de nuestros asesores se comunicará con usted dentro de un día hábil.",
+  // Programación
+  scheduling: {
+    title: "Programe una Consulta",
   },
 
   // Pie de Página

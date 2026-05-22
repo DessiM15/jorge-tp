@@ -346,7 +346,7 @@ const en = {
       "Schedule a free consultation with our pension specialists. We are here to help you plan a secure retirement.",
     pageTitle: "Contact Us",
     pageSubtitle:
-      "Ready to take the next step? Reach out for a free, no-obligation consultation with",
+      "Ready to take the next step? Pick a time for a free, no-obligation consultation with",
     tollFree: "Toll-Free",
     tollFreeDetail: "Mon-Fri, 8am-6pm",
     direct: "Direct",
@@ -361,34 +361,9 @@ const en = {
       "Serving educators from our Texas office.",
   },
 
-  // Contact Form
-  contactForm: {
-    title: "Send Us a Message",
-    firstName: "First Name",
-    firstNamePlaceholder: "John",
-    lastName: "Last Name",
-    lastNamePlaceholder: "Doe",
-    emailLabel: "Email Address",
-    emailPlaceholder: "john@example.com",
-    phone: "Phone Number",
-    phonePlaceholder: "(555) 123-4567",
-    topic: "Topic",
-    topicPlaceholder: "Select a topic...",
-    topicPension: "Pension Consulting",
-    topicRetirement: "Retirement Planning",
-    topicBenefits: "Benefits Review",
-    topicSpousal: "Spousal Planning",
-    topicTax: "Tax Strategy",
-    topicEarly: "Early Retirement",
-    topicOther: "Other",
-    message: "Message",
-    messagePlaceholder:
-      "Tell us about your situation and how we can help...",
-    sending: "Sending...",
-    send: "Send Message",
-    successTitle: "Message Sent",
-    successMessage:
-      "Thank you for reaching out. One of our advisors will get back to you within one business day.",
+  // Scheduling
+  scheduling: {
+    title: "Schedule a Consultation",
   },
 
   // Footer
